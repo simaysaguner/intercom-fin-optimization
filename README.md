@@ -1,7 +1,3 @@
-# intercom-fin-optimization
-Real-world case study on AI agent optimization, customer intent disambiguation and support efficiency.
-
-
 # Intercom Fin Optimization: Resolving Customer Intent Ambiguity
 
 **Real-world case study | AI Agent Optimization | Support Operations**
